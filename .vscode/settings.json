@@ -1,0 +1,7 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.currentSetup": "/home/kevin1563/.espressif/v6.0/esp-idf",
+  "idf.port": "/dev/ttyUSB0",
+  "idf.monitorPort": "/dev/ttyUSB0",
+  "idf.flashType": "UART"
+}
